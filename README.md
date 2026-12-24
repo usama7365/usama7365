@@ -32,19 +32,24 @@
 
 ###
 
-<h3 align="left">👩‍💻 About Me</h3>
+<h3 align="left">👨‍💻 About Me</h3>
 
 ###
 
-<p align="left">
-  Here are some Intro about me:<br><br>
-  - 🔭 I’m currently working as a Full Stack Engineer<br>
-  - 🌱 I’m currently learning RUST/ROR.<br>
-  - 👯 I’m looking to collaborate on Contribute to Open Source.<br>
-  
-  - 🤔 I’m looking for help with participating in Hackathons or Coding Challenges and Contributing to Open Source.<br>
-  - 💬 With a mastery of both React and Node, this Full Stack Developer excels at building robust and scalable web applications. Armed with a deep understanding of front-end and back-end technologies, they seamlessly integrate user-friendly interfaces with powerful server-side functionalities, delivering exceptional user experiences and efficient code solutions. 👨🏻‍💻✅
-</p>
+I'm a **Forward Deployed Engineer** and full-stack architect from Lahore, Pakistan. I work directly with clients, turn their problems into a design, and take it all the way to production.
+
+- 🔭 Now: leading client projects end to end, with React, Next.js, Node.js and TypeScript
+- 🤖 Focus: putting LLMs into real products, with RAG, tool calling, AI agents and workflow automation
+- 📦 Open source: I maintain [react-native-wireguard-vpn](https://github.com/usama7365/react-native-wireguard-vpn) and the tools below
+- 💬 Ask me about: AI features in SaaS products, system design, React Native, CI/CD
+
+| | |
+| --- | --- |
+| **AI** | LLM integration, RAG, vector search, tool calling, AI agents, evaluation |
+| **Frontend** | React, Next.js, React Native, TypeScript, Tailwind CSS, Vue.js, Angular |
+| **Backend** | Node.js, NestJS, Express, Python, REST, GraphQL, WebSockets |
+| **Data** | PostgreSQL, MongoDB, MySQL, SQL Server, Redis |
+| **Cloud** | AWS, Azure, GCP, Docker, Kubernetes, GitHub Actions |
 
 ## 🛠️ Open Source Tools
 
