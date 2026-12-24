@@ -46,6 +46,19 @@
   - 💬 With a mastery of both React and Node, this Full Stack Developer excels at building robust and scalable web applications. Armed with a deep understanding of front-end and back-end technologies, they seamlessly integrate user-friendly interfaces with powerful server-side functionalities, delivering exceptional user experiences and efficient code solutions. 👨🏻‍💻✅
 </p>
 
+## 🛠️ Open Source Tools
+
+Small tools for errors that waste hours. None of them has dependencies.
+
+| Tool | The problem it solves | Try it |
+| --- | --- | --- |
+| [**so16k**](https://github.com/usama7365/so16k) | Google Play says your app does not support 16 KB pages. Finds which package is to blame. | `npx so16k app-release.apk` |
+| [**lockmend**](https://github.com/usama7365/lockmend) | `Cannot find module @rollup/rollup-linux-x64-gnu` in CI. Restores what npm dropped from `package-lock.json`. | `npx lockmend` |
+| [**mcp-quiet**](https://github.com/usama7365/mcp-quiet) | One stray `console.log` disconnects your MCP server. Keeps stdout clean. | `npx -y mcp-quiet -- <server command>` |
+| [**nosuchfile**](https://github.com/usama7365/nosuchfile) | Docker says `no such file or directory`, but the file is there. Explains why. | `npx nosuchfile` |
+| [**toolpair**](https://github.com/usama7365/toolpair) | `tool_use ids were found without tool_result blocks`. Repairs LLM chat history (Python). | [See the README](https://github.com/usama7365/toolpair#readme) |
+
+
 ## ⚡ Fun Fact
 
 I prefer building my own systems instead of relying on third-party solutions 😄
