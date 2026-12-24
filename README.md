@@ -61,7 +61,7 @@ Small tools for errors that waste hours. None of them has dependencies.
 | [**lockmend**](https://github.com/usama7365/lockmend) | `Cannot find module @rollup/rollup-linux-x64-gnu` in CI. Restores what npm dropped from `package-lock.json`. | `npx lockmend` |
 | [**mcp-quiet**](https://github.com/usama7365/mcp-quiet) | One stray `console.log` disconnects your MCP server. Keeps stdout clean. | `npx -y mcp-quiet -- <server command>` |
 | [**nosuchfile**](https://github.com/usama7365/nosuchfile) | Docker says `no such file or directory`, but the file is there. Explains why. | `npx nosuchfile` |
-| [**toolpair**](https://github.com/usama7365/toolpair) | `tool_use ids were found without tool_result blocks`. Repairs LLM chat history (Python). | [See the README](https://github.com/usama7365/toolpair#readme) |
+| [**toolpair**](https://github.com/usama7365/toolpair) | `tool_use ids were found without tool_result blocks`. Repairs LLM chat history (Python). | `pip install toolpair` |
 
 
 ## ⚡ Fun Fact
