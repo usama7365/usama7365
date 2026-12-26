@@ -57,6 +57,7 @@ Small tools for errors that waste hours. None of them has dependencies.
 
 | Tool | The problem it solves | Try it |
 | --- | --- | --- |
+| [**llm-netcheck**](https://github.com/usama7365/llm-netcheck) | Your AI agent works on your laptop and fails on the customer's network. Finds the proxy, certificate or firewall to blame. | `npx llm-netcheck` |
 | [**so16k**](https://github.com/usama7365/so16k) | Google Play says your app does not support 16 KB pages. Finds which package is to blame. | `npx so16k app-release.apk` |
 | [**lockmend**](https://github.com/usama7365/lockmend) | `Cannot find module @rollup/rollup-linux-x64-gnu` in CI. Restores what npm dropped from `package-lock.json`. | `npx lockmend` |
 | [**mcp-quiet**](https://github.com/usama7365/mcp-quiet) | One stray `console.log` disconnects your MCP server. Keeps stdout clean. | `npx -y mcp-quiet -- <server command>` |
