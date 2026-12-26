@@ -15,13 +15,13 @@
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn logo" />
   </a>
   <a href="https://portfolio-usama7365.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=youtube&label=&color=FCFCFD&logoColor=6942C0&labelColor=&style=for-the-badge" height="25" alt="Portfolio logo" />
+    <img src="https://img.shields.io/static/v1?message=Portfolio&label=&color=FCFCFD&logoColor=6942C0&labelColor=&style=for-the-badge" height="25" alt="Portfolio logo" />
   </a>
 </div>
 
 ###
 
-<h1 align="center">Hi UsamaDev Here 👋</h1>
+<h1 align="center">Hi, I'm Usama Aamir 👋</h1>
 
 ###
 
@@ -55,14 +55,16 @@ I'm a **Forward Deployed Engineer** and full-stack architect from Lahore, Pakist
 
 Small tools for errors that waste hours. None of them has dependencies.
 
-| Tool | The problem it solves | Try it |
-| --- | --- | --- |
-| [**llm-netcheck**](https://github.com/usama7365/llm-netcheck) | Your AI agent works on your laptop and fails on the customer's network. Finds the proxy, certificate or firewall to blame. | `npx llm-netcheck` |
-| [**so16k**](https://github.com/usama7365/so16k) | Google Play says your app does not support 16 KB pages. Finds which package is to blame. | `npx so16k app-release.apk` |
-| [**lockmend**](https://github.com/usama7365/lockmend) | `Cannot find module @rollup/rollup-linux-x64-gnu` in CI. Restores what npm dropped from `package-lock.json`. | `npx lockmend` |
-| [**mcp-quiet**](https://github.com/usama7365/mcp-quiet) | One stray `console.log` disconnects your MCP server. Keeps stdout clean. | `npx -y mcp-quiet -- <server command>` |
-| [**nosuchfile**](https://github.com/usama7365/nosuchfile) | Docker says `no such file or directory`, but the file is there. Explains why. | `npx nosuchfile` |
-| [**toolpair**](https://github.com/usama7365/toolpair) | `tool_use ids were found without tool_result blocks`. Repairs LLM chat history (Python). | `pip install toolpair` |
+| Tool | The problem it solves | Try it | Version |
+| --- | --- | --- | --- |
+| [**llm-netcheck**](https://github.com/usama7365/llm-netcheck) | Your AI agent works on your laptop and fails on the customer's network. Finds the proxy, certificate or firewall to blame. | `npx llm-netcheck` | [![llm-netcheck version](https://img.shields.io/npm/v/llm-netcheck?label=)](https://www.npmjs.com/package/llm-netcheck) |
+| [**so16k**](https://github.com/usama7365/so16k) | Google Play says your app does not support 16 KB pages. Finds which package is to blame. | `npx so16k app-release.apk` | [![so16k version](https://img.shields.io/npm/v/so16k?label=)](https://www.npmjs.com/package/so16k) |
+| [**lockmend**](https://github.com/usama7365/lockmend) | `Cannot find module @rollup/rollup-linux-x64-gnu` in CI. Restores what npm dropped from `package-lock.json`. | `npx lockmend` | [![lockmend version](https://img.shields.io/npm/v/lockmend?label=)](https://www.npmjs.com/package/lockmend) |
+| [**mcp-quiet**](https://github.com/usama7365/mcp-quiet) | One stray `console.log` disconnects your MCP server. Keeps stdout clean. | `npx -y mcp-quiet -- <server command>` | [![mcp-quiet version](https://img.shields.io/npm/v/mcp-quiet?label=)](https://www.npmjs.com/package/mcp-quiet) |
+| [**nosuchfile**](https://github.com/usama7365/nosuchfile) | Docker says `no such file or directory`, but the file is there. Explains why. | `npx nosuchfile` | [![nosuchfile version](https://img.shields.io/npm/v/nosuchfile?label=)](https://www.npmjs.com/package/nosuchfile) |
+| [**toolpair**](https://github.com/usama7365/toolpair) | `tool_use ids were found without tool_result blocks`. Repairs LLM chat history (Python). | `pip install toolpair` | [![toolpair version](https://img.shields.io/pypi/v/toolpair?label=)](https://pypi.org/project/toolpair) |
+
+And a library: [**react-native-wireguard-vpn**](https://github.com/usama7365/react-native-wireguard-vpn), WireGuard VPN tunnels for React Native on Android and iOS. [![react-native-wireguard-vpn version](https://img.shields.io/npm/v/react-native-wireguard-vpn?label=)](https://www.npmjs.com/package/react-native-wireguard-vpn)
 
 
 ## ⚡ Fun Fact
@@ -94,7 +96,7 @@ Features include:
 
 🧠 **Built solo** — architecture, UI/UX, backend, real-time infra & deployment.
 
-🔗 [🔎 Live Demo](https://majestic-cobbler-e26b2b.netlify.app) | [🧾 Devpost Link](https://devpost.com/software/pixify-rf8px4) | [📁 Source Code (on request)](#)
+🔗 [🔎 Live Demo](https://majestic-cobbler-e26b2b.netlify.app) | [🧾 Devpost Link](https://devpost.com/software/pixify-rf8px4) | 📁 Source code on request
 
 ##
 
@@ -121,7 +123,7 @@ DentalHub is an AI-powered platform designed to streamline and enhance the opera
 - 📊 **Data Analytics:** Powerful analytics engine for tracking patient trends and practice performance.
 - 🖥️ **Modern User Interface:** Built using React, Tailwind CSS, and Lucide Icons.
 
-🔗 [🔎 Live Demo](https://dentalhub.onrender.com) | [🔗 View Certificate](https://credsverse.com/credentials/56852205-64b9-439e-89d8-77a138427b80) | [📁 Source Code (on request)](#)
+🔗 [🔎 Live Demo](https://dentalhub.onrender.com) | [🔗 View Certificate](https://credsverse.com/credentials/56852205-64b9-439e-89d8-77a138427b80) | 📁 Source code on request
 
 
 
