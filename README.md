@@ -123,7 +123,7 @@ DentalHub is an AI-powered platform designed to streamline and enhance the opera
 - 📊 **Data Analytics:** Powerful analytics engine for tracking patient trends and practice performance.
 - 🖥️ **Modern User Interface:** Built using React, Tailwind CSS, and Lucide Icons.
 
-🔗 [🔎 Live Demo](https://dentalhub.onrender.com) | [🔗 View Certificate](https://credsverse.com/credentials/56852205-64b9-439e-89d8-77a138427b80) | 📁 Source code on request
+🔗 [🔗 View Certificate](https://credsverse.com/credentials/56852205-64b9-439e-89d8-77a138427b80) | 📁 Source code on request
 
 
 
